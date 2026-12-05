@@ -1,3 +1,4 @@
+const FORM_ENDPOINT = 'https://formspree.io/f/xdezoegr';
 const form = document.getElementById('contact-form');
 const nameInput = document.getElementById('name');
 const nameError = document.getElementById('name-error');
@@ -67,29 +68,43 @@ messageInput.addEventListener('input', function () {
         validateMessage();
     }
 });
-form.addEventListener('submit', function (event) {
+form.addEventListener('submit', async function (event) {
     event.preventDefault();
 
-    let isValid = true;
     formStatus.textContent = '';
+    formStatus.classList.remove('error');
 
     const isNameValid = validateName();
-    if (!isNameValid) {
-        isValid = false;
-    }
-
     const isEmailValid = validateEmail();
-    if (!isEmailValid) {
-        isValid = false;
-    }
-
     const isMessageValid = validateMessage();
-    if (!isMessageValid) {
-        isValid = false;
+
+    if (!isNameValid || !isEmailValid || !isMessageValid) {
+        return;
     }
 
-    if (isValid) {
-        formStatus.textContent = 'Дякуємо! Ваше повідомлення надіслано.';
-        form.reset();
+    const submitButton = form.querySelector('button[type="submit"]');
+    submitButton.disabled = true;
+    submitButton.textContent = 'Надсилаємо...';
+
+    try {
+        const response = await fetch(FORM_ENDPOINT,{
+            method: 'POST',
+            body: new FormData(form),
+            headers: {'Accept': 'application/json'}
+        });
+
+        if (response.ok) {
+            formStatus.textContent = 'Дякуємо! Ваше повідомлення надіслано.';
+            form.reset();
+        }   else {
+            formStatus.textContent = 'Не вдалося надіслати. Спробуйте пізніше.';
+            formStatus.classList.add('error');
+        }
+    }   catch (error) {
+        formStatus.textContent = 'Немає зв\'язку з сервером. Перевірте інтернет.';
+        formStatus.classList.add('error');
     }
+
+    submitButton.disabled = false;
+    submitButton.textContent = 'Надіслати';
 });
