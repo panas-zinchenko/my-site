@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Навчальний сайт: перші кроки у веброзробці на HTML, CSS і JavaScript.">
     <title>Контакти — Мій перший сайт</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -11,7 +12,8 @@
 <header>
     <nav class="navbar">
         <div class="logo">Мій Сайт</div>
-        <ul class="nav-links">
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Відкрити меню">☰</button>
+        <ul class="nav-links" id="nav-links">
             <li><a href="index.html">Головна</a></li>
             <li><a href="about.html">Про мене</a></li>
             <li><a href="contact.html"aria-current="page">Контакти</a></li>
@@ -61,4 +63,5 @@
     <p>&copy; 2026 Мій Сайт. Створено під час навчання HTML.</p>
 </footer>
 <script src="script.js"></script>
+<script src="menu.js"></script>
 </body>
