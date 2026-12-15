@@ -7,6 +7,9 @@ if (savedTheme === 'dark' || (savedTheme === null && prefersDark)) {
 
 document.addEventListener('DOMContentLoaded', function () {
     const themeToggle = document.querySelector('.theme-toggle');
+    if (!themeToggle) {
+        return;
+    }
 
     function updateButton() {
         const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
