@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Мій перший сайт",
+    "description": "Сайт на HTML, CSS і JavaScript з темною темою та формою зворотного зв'язку.",
+    "category": "html"
+  },
+  {
+    "title": "Форма з валідацією",
+    "description": "Перевірка полів у реальному часі та відправка повідомлень через Formspree.",
+    "category": "javascript"
+  },
+  {
+    "title": "Вправа з Git",
+    "description": "Створення гілок, злиття та розв'язання конфліктів.",
+    "category": "git"
+  }
+]
