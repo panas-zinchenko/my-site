@@ -457,6 +457,20 @@ footer {
     height: 160px;
   }
 }
+
+/* ===== Анімації ===== */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: none;
+  }
+}
 /* ===== Форма зворотного зв'язку ===== */
   #contact-form {
       max-width: 500px;
