@@ -1,4 +1,4 @@
-const revealItems = document.querySelectorAll('.card, .gallery-item, .contact-list li');
+const revealItems = document.querySelectorAll('.card, .gallery-item, .contact-list, .timeline-card');
 
 const observer = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {

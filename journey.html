@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Мій шлях у веброзробці: від першої сторінки до портфоліо.">
+    <title>Мій шлях — Мій перший сайт</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/theme.js"></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">Мій Сайт</div>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Відкрити меню">☰</button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про мене</a></li>
+            <li><a href="journey.html" aria-current="page">Мій шлях</a></li>
+            <li><a href="portfolio.html">Портфоліо</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+            <li><button class="theme-toggle" aria-label="Увімкнути темну тему">🌙</button></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <h1>Мій шлях</h1>
+    </section>
+
+    <section class="page-content page-content--timeline">
+        <ol class="timeline">
+
+            <li class="timeline-item">
+                <article class="timeline-card">
+                    <time datetime="2026-09-16">16 вересня 2026</time>
+                    <h2>Перший сайт</h2>
+                    <p>Створив базову структуру сайту й виклав код на GitHub.</p>
+                </article>
+            </li>
+
+            <li class="timeline-item">
+                <article class="timeline-card">
+                    <time datetime="2026-10-12">12 жовтня 2026</time>
+                    <h2>Форма зворотного зв'язку</h2>
+                    <p>Написав першу перевірку полів на JavaScript.</p>
+                </article>
+            </li>
+
+            <li class="timeline-item">
+                <article class="timeline-card">
+                    <time datetime="2026-12-05">5 грудня 2026</time>
+                    <h2>Справжня відправка</h2>
+                    <p>Підключив Formspree, і повідомлення почали приходити на пошту.</p>
+                </article>
+            </li>
+
+            <li class="timeline-item">
+                <article class="timeline-card">
+                    <time datetime="2026-12-09">9 грудня 2026</time>
+                    <h2>UI/UX</h2>
+                    <p>Навів лад у кольорах, шрифтах і станах кнопок.</p>
+                </article>
+            </li>
+
+            <li class="timeline-item">
+                <article class="timeline-card">
+                    <time datetime="2026-12-15">15 грудня 2026</time>
+                    <h2>Темна тема</h2>
+                    <p>Додав перемикач, який запам'ятовує вибір.</p>
+                </article>
+            </li>
+
+            <li class="timeline-item">
+                <article class="timeline-card">
+                    <time datetime="2026-12-20">20 грудня 2026</time>
+                    <h2>Портфоліо</h2>
+                    <p>Зробив сторінку з проєктами з JSON і фільтром.</p>
+                </article>
+            </li>
+
+        </ol>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Мій Сайт. Створено під час навчання HTML.</p>
+</footer>
+
+<script src="js/menu.js"></script>
+<script src="js/reveal.js"></script>
+</body>
+</html>
