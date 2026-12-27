@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Список справ: навчальний проєкт на JavaScript.">
+    <title>Список справ — Мій перший сайт</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/theme.js"></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">Мій Сайт</div>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Відкрити меню">☰</button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про мене</a></li>
+            <li><a href="journey.html">Мій шлях</a></li>
+            <li><a href="portfolio.html">Портфоліо</a></li>
+            <li><a href="todo.html" aria-current="page">Список справ</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+            <li><button class="theme-toggle" aria-label="Увімкнути темну тему">🌙</button></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <h1>Список справ</h1>
+    </section>
+
+    <section class="page-content">
+        <form id="todo-form">
+            <label for="todo-input">Нова справа</label>
+            <input type="text" id="todo-input" name="todo">
+            <button type="submit">Додати</button>
+        </form>
+
+        <ul id="todo-list"></ul>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Мій Сайт. Створено під час навчання HTML.</p>
+</footer>
+
+<script src="js/menu.js"></script>
+<script src="js/todo.js"></script>
+</body>
+</html>

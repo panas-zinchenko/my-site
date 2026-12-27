@@ -634,3 +634,73 @@ footer {
     right: auto;
   }
 }
+
+/* ===== Список справ ===== */
+#todo-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+#todo-form label {
+  width: 100%;
+  font-weight: 600;
+}
+
+#todo-input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  font: inherit;
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+#todo-form button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 600;
+  background: var(--color-primary);
+  color: var(--color-dark);
+  cursor: pointer;
+}
+
+#todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  list-style: none;
+}
+
+#todo-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  background: var(--color-surface);
+}
+
+#todo-list label {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+#todo-list button {
+  min-height: 44px;
+  border: none;
+  background: none;
+  font: inherit;
+  color: var(--color-error);
+  cursor: pointer;
+}
